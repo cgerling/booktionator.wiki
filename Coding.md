@@ -3,8 +3,8 @@ Since typing is one of the tricks of TypeScript, use it whenever you can (avoid 
 
 ## Components
 All the component related files must be in the same folder(with the component name), expects if it's on shared module*. Every component must have 3 basic files:
-* template - the skeleton (i.e. `<name>.html`)
-* style - the visual configuration (i.e. `<name>.css`)
+* template - the skeleton (i.e. `<name>.component.html`)
+* style - the visual configuration (i.e. `<name>.component.css`)
 * component - the definition and/or behavior (i.e. `<name>.component.ts`)
 
 Beyond that you can have:
