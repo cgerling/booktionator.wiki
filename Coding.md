@@ -16,7 +16,7 @@ Beyond that you can have:
 Generally the services will be used to make the external communication (i.e. requests for an web api) or deal with a logic that is shared between components.
 
 ## OnInit - ngOnInit
-On Angular we have the [OnInit](https://angular.io/api/core/OnInit) interface that represents the begin of component life cycle and is called after the data-bound has initialized. Some say that is a good practice ever implement this interface, regardless of whether it's necessary or not. The behavior of this method may be misunderstood and using this to initialize component fields and default values, we prefer to give this responsibility to `constructor` and leave the `ngOnInit` to component and angular related stuff only.
+On Angular we have the [OnInit](https://angular.io/api/core/OnInit) interface that represents the begin of component life cycle and is called after the data-bound has initialized. Some say that is a good practice ever implement this interface, regardless of whether it's necessary or not. The behavior of this method may be misunderstood and using this to initialize component fields and default values, we prefer to implement the lifecycle interfaces([OnInit](https://angular.io/api/core/OnInit), [OnChanges](https://angular.io/api/core/OnChanges), [OnDestroy](https://angular.io/api/core/OnDestroy)) only when it's necessary and give the initialization responsibility to `constructor`, leave the `ngOnInit` to component and angular related stuff only.
 
 ##  Dependency Injection syntax
 ```typescript
@@ -33,3 +33,4 @@ export class Component {
         this.service = service;
     }
 ```
+This way the attribute declaration and his assign doesn't mix with each other and leaves a much cleaner `constructor` declaration.
