@@ -1,5 +1,5 @@
 ## Types
-Since typing is one of the tricks of TypeScript, use it whenever you can (avoid typing with any, unless it's the only way). Always create the appropriated structure to use objects (i.e. create classes and interfaces if necessary), the location of these structure still has to be decided. When the use of a native resource is necessary create a definition file `.d.ts` and a module to it.
+Since typing is one of the tricks of TypeScript, use it whenever you can (avoid typing with `any`, unless it's the only way). Always create the appropriated structure to use objects (i.e. create classes and interfaces if necessary), the location of these structure still has to be decided. When the use of a native resource is necessary create a definition file `.d.ts` and a module to it.
 
 ## Components
 All the component related files must be in the same folder(with the component name), expects if it's on shared module*. Every component must have 3 basic files:
