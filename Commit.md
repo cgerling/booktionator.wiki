@@ -1,7 +1,7 @@
-A commit pattern has been decided and none better than those that make this project easier to accomplish, the Angular commit pattern. 
+A commit pattern has been decided and none better than the Angular commit pattern.
 
 ## Format
-Each commit message consists of a **header**, a **body** and a **footer**.  The header has a special
+Each commit message consists of a **header**, a **body** and a **footer**. The header has a special
 format that includes a **type**, a **scope** and a **subject**:
 
 ```
@@ -41,7 +41,7 @@ The scope should be the name of the **component**, **module** or **file** affect
 The subject contains succinct description of the change:
 
 * use the imperative, present tense: "change" not "changed" nor "changes"
-* don't capitalize first letter
+* do not capitalize the first letter
 * no dot (.) at the end
 
 ### Body
@@ -54,4 +54,4 @@ reference GitHub issues that this commit **Closes**.
 
 **Breaking Changes** should start with the word `BREAKING CHANGE:` with a space or two newlines. The rest of the commit message is then used for this.
 
-For further information or samples look at the [full document](https://github.com/angular/angular/blob/c6b75b0823b33a899ffa5d840dc930f3c6cd14ed/CONTRIBUTING.md) that this was taken.
+For further information or samples look at the [full document](https://github.com/angular/angular/blob/c6b75b0823b33a899ffa5d840dc930f3c6cd14ed/CONTRIBUTING.md) from where this was taken.
