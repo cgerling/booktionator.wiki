@@ -2,7 +2,7 @@
 A brand new way to get books.
 
 ## Commands
-`start` - start a development server at localhost
+`start` - start a development server on localhost
 
 `start-on-local` - start a development server accessible on local network
 
@@ -10,7 +10,7 @@ A brand new way to get books.
 
 `test` - run unit tests
 
-`lint` - run the linter
+`lint` - run linter
 
 You can run the commands above with `npm`, `yarn` or `angular-cli`.
 i.e. `npm start`, `yarn start` or `ng start`.
