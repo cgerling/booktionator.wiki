@@ -1,4 +1,4 @@
-The source code depends directly on `angular-cli` and `firebase-tools`, if you haven't this installed execute the following command `npm -g install @angular/cli firebase-tools`(or, if you are using yarn, `yarn global add @angular/cli firebase-tools`). To see what you can do with this two see their respective documentation([Angular CLI](https://github.com/angular/angular-cli/wiki)/[Firebase Tools](https://github.com/firebase/firebase-tools#commands)).
+The source code depends directly on `angular-cli` and `firebase-tools`. If you do not have these installed, execute the following command: `npm -g install @angular/cli firebase-tools`(or, if you are using yarn, `yarn global add @angular/cli firebase-tools`). To see what you can do with these two, see their respective documentations ([Angular CLI](https://github.com/angular/angular-cli/wiki)/[Firebase Tools](https://github.com/firebase/firebase-tools#commands)).
 
 ## Cloning
 Follow these steps to get up and running:
